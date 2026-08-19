@@ -1,3 +1,5 @@
+<img width="1400" height="560" alt="promo-large-1400x560" src="https://github.com/user-attachments/assets/2737e186-c0b8-4738-a145-281419ad5e2e" />
+
 # Trapezzini Filter
 
 Browser-Erweiterung für Chrome und Firefox, die auf r/wallstreetbetsGER und
